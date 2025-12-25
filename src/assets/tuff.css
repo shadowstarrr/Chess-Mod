@@ -1,0 +1,225 @@
+:root {
+  --tuff-bg: #262421;
+  --tuff-bg-soft: #1f1f1f;
+  --tuff-bg-hover: #2d2d2d;
+
+  --tuff-border: #3a3a3a;
+  --tuff-border-soft: #333;
+
+  --tuff-text: #eaeaea;
+  --tuff-text-soft: #bdbdbd;
+  --tuff-text-muted: #9a9a9a;
+
+  --tuff-green: #81b64c;
+  --tuff-green-dark: #6fa23f;
+
+  --tuff-danger: #7f1d1d;
+
+  --tuff-radius-sm: 6px;
+  --tuff-radius-md: 10px;
+
+  --tuff-shadow: 0 8px 24px rgba(0,0,0,.45);
+}
+
+/* ================= BASE ================= */
+
+.tuff {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--tuff-text);
+}
+
+/* ================= CARD / PANEL ================= */
+
+.tuff-card {
+  background: var(--tuff-bg);
+  border: 1px solid var(--tuff-border);
+  border-radius: var(--tuff-radius-md);
+  padding: 12px;
+  box-shadow: var(--tuff-shadow);
+}
+
+.tuff-card.soft {
+  background: var(--tuff-bg-soft);
+}
+
+/* ================= BUTTONS ================= */
+
+.tuff-btn {
+  padding: 7px 12px;
+  border-radius: var(--tuff-radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background .15s ease, filter .15s ease;
+}
+
+.tuff-btn.primary {
+  background: var(--tuff-green);
+  color: #1a1a1a;
+}
+
+.tuff-btn.primary:hover {
+  filter: brightness(1.1);
+}
+
+.tuff-btn.ghost {
+  background: transparent;
+  border: 1px solid var(--tuff-border);
+  color: var(--tuff-text-soft);
+}
+
+.tuff-btn.ghost:hover {
+  background: var(--tuff-bg-hover);
+  color: var(--tuff-text);
+}
+
+.tuff-btn.danger {
+  background: var(--tuff-danger);
+  color: #fca5a5;
+}
+
+/* ================= INPUTS ================= */
+
+.tuff-input {
+  width: 100%;
+  background: var(--tuff-bg-soft);
+  border: 1px solid var(--tuff-border);
+  border-radius: var(--tuff-radius-sm);
+  padding: 7px 10px;
+  font-size: 12px;
+  color: var(--tuff-text);
+  transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.tuff-input::placeholder {
+  color: var(--tuff-text-muted);
+}
+
+.tuff-input:hover {
+  background: #202020;
+}
+
+.tuff-input:focus {
+  outline: none;
+  border-color: var(--tuff-green);
+  box-shadow: 0 0 0 1px rgba(129,182,76,.35);
+}
+
+/* FILE INPUT */
+
+.tuff-file {
+  background: var(--tuff-bg-soft);
+  border: 1px dashed var(--tuff-border);
+  border-radius: var(--tuff-radius-sm);
+  padding: 6px;
+  font-size: 11px;
+  color: var(--tuff-text-soft);
+  cursor: pointer;
+}
+
+.tuff-file::file-selector-button {
+  margin-right: 8px;
+  padding: 5px 10px;
+  border-radius: var(--tuff-radius-sm);
+  border: none;
+  background: var(--tuff-bg-hover);
+  color: var(--tuff-text);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tuff-file::file-selector-button:hover {
+  background: var(--tuff-green);
+  color: #1a1a1a;
+}
+
+/* ================= BADGES ================= */
+
+.tuff-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--tuff-bg-hover);
+  color: var(--tuff-text-soft);
+}
+
+.tuff-badge.green {
+  background: var(--tuff-green);
+  color: #1a1a1a;
+}
+
+/* ================= MODAL ================= */
+
+.tuff-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999999;
+}
+
+.tuff-modal-box {
+  background: var(--tuff-bg);
+  border-radius: var(--tuff-radius-md);
+  padding: 14px;
+  min-width: 300px;
+  border: 1px solid var(--tuff-border);
+  box-shadow: var(--tuff-shadow);
+}
+
+/* ================= TOAST ================= */
+
+.tuff-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--tuff-bg);
+  border: 1px solid var(--tuff-border);
+  color: var(--tuff-text);
+  padding: 8px 12px;
+  border-radius: var(--tuff-radius-sm);
+  font-size: 12px;
+  box-shadow: var(--tuff-shadow);
+  animation: tuff-toast .2s ease forwards;
+  z-index: 999999;
+}
+
+.tuff-toast.error {
+  border-color: var(--tuff-danger);
+  color: #fca5a5;
+}
+
+@keyframes tuff-toast {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================= UTILS ================= */
+
+.tuff-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tuff-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tuff-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tuff-muted {
+  color: var(--tuff-text-muted);
+}

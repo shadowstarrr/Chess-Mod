@@ -1,0 +1,21 @@
+{
+  "name": "chess_mod",
+  "module": "./src/index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bunx esbuild src/main.ts --bundle --outfile=dist/content.js --format=iife --target=es2020"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "esbuild": "^0.27.2"
+  },
+  "author": {
+    "name": "Shadow Star",
+    "url": "https://github.com/shadowstarrr"
+  }
+}

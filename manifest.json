@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Chess Mod",
+  "version": "1.0.0",
+  "description": "Client-side mod Chess.com",
+  "content_scripts": [
+    {
+      "matches": ["https://www.chess.com/*"],
+      "js": ["dist/content.js"]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+.board-layout-chessboard .board {
+  background-image: url("https://raw.githubusercontent.com/FSA1/Styles/main/Furia/furia-cb-blue.png") !important; /* Chess Board Background */
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+
+.piece {
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+}
+
+.piece.wp { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/wp.png") !important; } /* WHITE PAWN */
+.piece.wr { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/wr.png") !important; } /* WHITE ROOK */
+.piece.wb { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/wb.png") !important; } /* WHITE BISHOP */
+.piece.wq { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/wq.png") !important; } /* WHITE QUEEN */
+.piece.wk { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/wk.png") !important; } /* WHITE KING */
+
+.piece.bp { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/bp.png") !important; } /* BLACK PAWN */
+.piece.br { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/br.png") !important; } /* BLACK ROOK */
+.piece.bb { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/bb.png") !important; } /* BLACK BISHOP */
+.piece.bq { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/bq.png") !important; } /* BLACK QUEEN */
+.piece.bk { background-image: url("https://images.chesscomfiles.com/chess-themes/pieces/alpha/150/bk.png") !important; } /* BLACK KING */
+
+.piece.bn, .promotion-piece.bn {background-image: url("https://raw.githubusercontent.com/FSA1/Styles/refs/heads/main/Furia/Nike_X_FURIA_eSports/bn.png")!important;} /* PROMOTION WHITE KNIGHT */
+.piece.wn, .promotion-piece.wn {background-image: url("https://raw.githubusercontent.com/FSA1/Styles/main/Furia/furiaNeoHigh-Res1-wn.png")!important;} /* PROMOTION BLACK KNIGHT */
+/* .piece.name .promotion-piece.name -> in the board AND in promotion */
+
+.square.highlight,
+.square.last-move,
+.highlight,
+.last-move {
+  background-color: rgba(59, 130, 246, 0.45) !important; /* Block Color */
+}
